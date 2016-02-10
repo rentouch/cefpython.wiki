@@ -249,7 +249,7 @@ This is an alias for the `LoadUrl` method.
 Available only in CEF 3.
 
 Send a notification to the browser that the screen info has changed. The<br>
-browser will then call <a href='RenderHandler'>RenderHandler</a>.`GetScreenInfo()` to update the<br>
+browser will then call [RenderHandler](RenderHandler).`GetScreenInfo()` to update the<br>
 screen information with the new values. This simulates moving the webview<br>
 window from one display to another, or changing the properties of the<br>
 current display. This method is only used when window rendering is<br>
@@ -259,7 +259,7 @@ disabled.
 
 Call this method before destroying a contained browser window. This method<br>
 performs any internal cleanup that may be needed before the browser window<br>
-is destroyed. See <a href='LifespanHandler'>LifespanHandler</a>::`DoClose()` documentation for<br>
+is destroyed. See [LifespanHandler](LifespanHandler)::`DoClose()` documentation for<br>
 additional usage information.
 
 ### Reload() (void)
@@ -279,10 +279,10 @@ listed on this wiki page.
 Sending keyboard input using this function is not trivial, it is<br>
 recommended to use one of `SendKeys` libraries available on Windows:
 
-<ul><li><a href='http://code.google.com/p/pywinauto/source/browse/pywinauto/SendKeysCtypes.py'>http://code.google.com/p/pywinauto/source/browse/pywinauto/SendKeysCtypes.py</a>
-</li><li><a href='http://code.google.com/p/sendkeys-ctypes/'>http://code.google.com/p/sendkeys-ctypes/</a>
-</li><li><a href='https://github.com/zvodd/sendkeys-py-si'>https://github.com/zvodd/sendkeys-py-si</a>
-</li><li><a href='https://bitbucket.org/orutherfurd/sendkeys/overview'>https://bitbucket.org/orutherfurd/sendkeys/overview</a></li></ul>
+- [http://code.google.com/p/pywinauto/source/browse/pywinauto/SendKeysCtypes.py](http://code.google.com/p/pywinauto/source/browse/pywinauto/SendKeysCtypes.py)
+- [http://code.google.com/p/sendkeys-ctypes/](http://code.google.com/p/sendkeys-ctypes/)
+- [https://github.com/zvodd/sendkeys-py-si](https://github.com/zvodd/sendkeys-py-si)
+- [https://bitbucket.org/orutherfurd/sendkeys/overview](https://bitbucket.org/orutherfurd/sendkeys/overview)
 
 Send a key event to the browser.
 
@@ -298,9 +298,9 @@ cefpython.`KEYTYPE_CHAR`<br>
 
 `keyInfo` on Linux is a tuple(int key).
 
-`key` in `keyInfo` is a <a href='VirtualKey'>VirtualKey</a>.
+`key` in `keyInfo` is a [VirtualKey](VirtualKey).
 
-`modifiers` parameter is a <a href='VirtualKey'>VirtualKey</a>.
+`modifiers` parameter is a [VirtualKey](VirtualKey).
 
 ### SendKeyEvent(`KeyEvent` event) (void)
 
@@ -308,7 +308,7 @@ These arguments and description apply for CEF 3 only. In CEF 1 this<br>
 function has a different number of arguments, see the previous<br>
 function listed on this wiki page.
 
-`KeyEvent` is a dictionary, see <a href='KeyboardHandler'>KeyboardHandler</a>.`OnPreKeyEvent()`
+`KeyEvent` is a dictionary, see [KeyboardHandler](KeyboardHandler).`OnPreKeyEvent()`
 for a description of the available keys.
 
 ### SendMouseClickEvent(int `x`, int `y`, int `mouseButtonType`, bool `mouseUp`, int `clickCount`, int `modifiers`=0) (void)
@@ -339,13 +339,13 @@ enum cef_event_flags_t {
         EVENTFLAG_IS_RIGHT            = 1 << 11,
 ```
 
-### SendMouseMoveEvent(int x, int y, bool mouseLeave) (void)
+### SendMouseMoveEvent(int `x`, int `y`, bool `mouseLeave`, int `modifiers`=0) (void)
 
 Send a mouse move event to the browser. The |x| and |y| coordinates are relative to the upper-left corner of the view.
 
-### SendMouseWheelEvent(int x, int y, int deltaX, int deltaY) (void)
+### SendMouseWheelEvent(int `x`, int `y`, int `deltaX`, int `deltaY`, int `modifiers`=0) (void)
 
-Send a mouse wheel event to the browser. The |x| and |y| coordinates are relative to the upper-left corner of the view. The |deltaX| and |deltaY| values represent the movement delta in the X and Y directions respectively. In order to scroll inside select popups with window rendering disabled <a href='RenderHandler'>RenderHandler</a>.`GetScreenPoint()` should be implemented properly.
+Send a mouse wheel event to the browser. The |x| and |y| coordinates are relative to the upper-left corner of the view. The |deltaX| and |deltaY| values represent the movement delta in the X and Y directions respectively. In order to scroll inside select popups with window rendering disabled [RenderHandler](RenderHandler).`GetScreenPoint()` should be implemented properly.
 
 ### SendFocusEvent(bool setFocus) (void)
 
@@ -377,7 +377,7 @@ Set whether mouse cursor change is disabled.
 
 Available only in cefpython 1. Not yet implemented in cefpython 3.
 
-Set the size of the specified element. This method is only used when window rendering is disabled (off-screen browser). This function is asynchronous, after a call to `SetSize()` the <a href='RenderHandler'>RenderHandler</a>.`OnPaint()` event might still have the old size, you would have to ignore it and wait for the next one <a href='RenderHandler'>RenderHandler</a>.`OnPaint()` event.
+Set the size of the specified element. This method is only used when window rendering is disabled (off-screen browser). This function is asynchronous, after a call to `SetSize()` the [RenderHandler](RenderHandler).`OnPaint()` event might still have the old size, you would have to ignore it and wait for the next one [RenderHandler](RenderHandler).`OnPaint()` event.
 
 See `GetSize()` for possible values of `paintElementType`.
 
@@ -397,7 +397,7 @@ Open developer tools in a popup window.
 
 Available only in CEF 3.
 
-Download the file at |url| using <a href='DownloadHandler'>DownloadHandler</a>.
+Download the file at |url| using [DownloadHandler](DownloadHandler).
 
 ### StopLoad() (void)
 
@@ -415,11 +415,11 @@ This function is Windows-only.
 
 ### WasResized() (void)
 
-Notify the browser that the widget has been resized. The browser will first call <a href='RenderHandler'>RenderHandler</a>::`GetViewRect` to get the new size and then call <a href='RenderHandler'>RenderHandler</a>::`OnPaint` asynchronously with the updated regions.
+Notify the browser that the widget has been resized. The browser will first call [RenderHandler](RenderHandler)::`GetViewRect` to get the new size and then call [RenderHandler](RenderHandler)::`OnPaint` asynchronously with the updated regions.
 This method is only used when window rendering is disabled.
 
 ### WasHidden(bool `hidden`) (void)
 
 Available only in CEF 3.
 
-Notify the browser that it has been hidden or shown. Layouting and <a href='RenderHandler'>RenderHandler</a>::`OnPaint` notification will stop when the browser is hidden. This method is only used when window rendering is disabled.
+Notify the browser that it has been hidden or shown. Layouting and [RenderHandler](RenderHandler)::`OnPaint` notification will stop when the browser is hidden. This method is only used when window rendering is disabled.
