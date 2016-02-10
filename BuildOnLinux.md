@@ -18,7 +18,7 @@ You can use precompiled binaries from [cefbuilds.com](http://cefbuilds.com/), so
   * tcmalloc patch - when this patch is not applied, the cefpython library must be imported the very first in application before any other libraries ([Issue 73](../issues/73))
   * https caching certificate errors patch - https caching on sites with certificate errors won't be enabled
 
-CEF branch and revision from cefbuilds.com must match the ones provided in the [BUILD\_COMPATIBILITY.txt](https://github.com/cztomczak/cefpython/blob/master/cefpython/cef3/BUILD_COMPATIBILITY.txt) file. For example in a file named "CEF3.1650.1639", the 1650 number is a branch and the 1639 number is a revision. See also the VersionNumbering wiki page for more details.
+CEF branch and revision from cefbuilds.com must match the ones provided in the [BUILD\_COMPATIBILITY.txt](../blob/master/cefpython/cef3/BUILD_COMPATIBILITY.txt) file. For example in a file named "CEF3.1650.1639", the 1650 number is a branch and the 1639 number is a revision. See also the VersionNumbering wiki page for more details.
 
 When using precompiled binaries you can ignore steps on this page that refer to building Chromium/CEF that do not apply.
 
@@ -61,9 +61,9 @@ g++ --version
 
 1. Go open the BUILD\_COMPATIBILITY.txt file.
 
-For CEF 1: https://github.com/cztomczak/cefpython/blob/master/cefpython/cef1/BUILD_COMPATIBILITY.txt
+For CEF 1: ../blob/master/cefpython/cef1/BUILD_COMPATIBILITY.txt
 
-For CEF 3: https://github.com/cztomczak/cefpython/blob/master/cefpython/cef3/BUILD_COMPATIBILITY.txt
+For CEF 3: ../blob/master/cefpython/cef3/BUILD_COMPATIBILITY.txt
 
 Later we will need the "Chromium release url" and and the "CEF repository url" so keep it in sight.
 

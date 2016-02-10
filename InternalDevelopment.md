@@ -1,4 +1,21 @@
-# Internal development #
+## Track project updates ##
+
+To track Git commits subscribe to [this RSS feed](../commits/master.atom) or just watch the project and be notified via email or GitHub site.
+
+## Recommended software
+
+Markdownd editor:
+* You can easily edit markdown pages with [Atom editor](https://atom.io/) and the [markdown-preview](https://atom.io/packages/markdown-preview) plugin. You can clone wiki locally using [this url](https://github.com/cztomczak/cefpython.wiki.git).
+
+Git clients:
+* GitHub Desktop - https://windows.github.com/ - easy "Sync" button, love it!
+* Tortoise Git for Windows - https://code.google.com/p/tortoisegit/ - nice explorer context menu tools
+* SourceTreeApp - http://www.sourcetreeapp.com/ - integrates good with bitbucket (upstream CEF)
+* GIT GUI, Git Bash - included in explorer context menu with with Git for Windows
+
+Python and Cython IDE:
+* LiClipse (PyDev) - http://www.liclipse.com/ - it's awesome!
+* For [Submlime Text 3](https://www.sublimetext.com/3) editor use the [Cython syntax highlighting](https://github.com/NotSqrt/sublime-cython) and [CTags](https://github.com/SublimeText/CTags) plugins.
 
 ## Build instructions ##
 
@@ -6,12 +23,6 @@ See build instructions on these wiki pages:
   * [BuildOnWindows](BuildOnWindows)
   * [BuildOnLinux](BuildOnLinux)
   * [BuildOnMac](BuildOnMac)
-
-## Sending patches ##
-
-When attaching a patch in the Issue Tracker please also provide tests for the new functionality if applies. It can be a manual test added to the wxpython.py example or a unit test (see [Issue 59](../issues/59)). Please ensure that all new functionality was tested.
-
-See also code style guidelines below.
 
 ## Python/Cython style guidelines ##
 
@@ -21,9 +32,7 @@ See also code style guidelines below.
   * limit all lines to a maximum of 79 characters (comments should be shorter, max 60-65 chars)
   * do your best for the new code to be consistent with existing code base
 
-## Track project updates ##
 
-To track Git commits subscribe to [this RSS feed](https://github.com/cztomczak/cefpython/commits/master.atom).
 
 ## Debug CEF stack trace ##
 
@@ -88,8 +97,4 @@ http://docs.cython.org/src/userguide/debugging.html#using-the-debugger
 
 ## Updating to a newer CEF version ##
 
-To see changes in the CEF API compare "cefpython/ce3/include/" directory with the new CEF "include/" directory. When doing so compare the CEF header files downloaded directly from the CEF SVN repository, as the CEF "include/" directory obtained from binary build will not include platform specific header files. For example to fetch CEF 3 branch 1650 revision `1639` use this command:
-
-```
-svn checkout http://chromiumembedded.googlecode.com/svn/branches/1650@1639 cef3-b1650-r1639
-```
+To see changes in the CEF API compare "cefpython/cef3/include/" directory with the new CEF "include/" directory. When doing so compare the CEF header files downloaded directly from the CEF git repository, as the CEF "include/" directory obtained from binary build will not include platform specific header files.

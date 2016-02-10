@@ -46,7 +46,7 @@ bool **DoClose**([Browser](Browser) browser)
 > the associated OS window has been destroyed (for those browsers it is no
 > longer possible to cancel the close).
 
-> See complete description of this callback in [cef\_life\_span\_handler.h](https://github.com/cztomczak/cefpython/blob/master/cefpython/cef3/include/cef_life_span_handler.h).
+> See complete description of this callback in [cef\_life\_span\_handler.h](../blob/master/cefpython/cef3/include/cef_life_span_handler.h).
 
 void **OnBeforeClose**([Browser](Browser) browser)
 

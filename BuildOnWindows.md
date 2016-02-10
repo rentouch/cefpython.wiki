@@ -7,7 +7,7 @@ Table of contents:
 
 ## Preliminary notes ##
 
-  * The steps of downloading and building Chromium from sources may be skipped by downloading CEF ready binaries from [cefbuilds.com](http://cefbuilds.com/). The branch and revision must match with the ones provided in the [BUILD\_COMPATIBILITY.txt](https://github.com/cztomczak/cefpython/blob/master/cefpython/cef3/BUILD_COMPATIBILITY.txt) file.
+  * The steps of downloading and building Chromium from sources may be skipped by downloading CEF ready binaries from [cefbuilds.com](http://cefbuilds.com/). The branch and revision must match with the ones provided in the [BUILD\_COMPATIBILITY.txt](../blob/master/cefpython/cef3/BUILD_COMPATIBILITY.txt) file.
   * The path to the chromium directory should not contain any spaces
   * Compiling cefpython was tested with Python 2.7 / 3.2 (32bit). See [Issue 121](../issues/121) for Python 3.4 support.
   * To build Chromium you will need Windows 7 64-bit or later.
@@ -56,9 +56,9 @@ It should display "Python 2.6.2".
 
 1. Go open the BUILD\_COMPATIBILITY.txt file.
 
-For CEF 1: https://github.com/cztomczak/cefpython/blob/master/cefpython/cef1/BUILD_COMPATIBILITY.txt
+For CEF 1: ../blob/master/cefpython/cef1/BUILD_COMPATIBILITY.txt
 
-For CEF 3: https://github.com/cztomczak/cefpython/blob/master/cefpython/cef3/BUILD_COMPATIBILITY.txt
+For CEF 3: ../blob/master/cefpython/cef3/BUILD_COMPATIBILITY.txt
 
 Later we will need the "Chromium release url" and and the "CEF repository url" so keep it in sight.
 

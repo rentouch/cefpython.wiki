@@ -35,11 +35,11 @@ Python 2.7 32-bit and 64-bit downloads are available. Python 3.4 is not yet supp
 <h2>Examples</h2>
 
 To run some examples go to the examples/ directory that is inside the cefpython3 package. Type "<code>pip show cefpython3</code>" to see where the cefpython3 package was installed. It is recommended to run the wxpython.py example which presents the most features.<br>
-<ul><li><a href='https://github.com/cztomczak/cefpython/blob/master/cefpython/cef3/windows/binaries_64bit/wxpython.py'>wxpython.py</a> - example of embedding using the <a href='http://www.wxpython.org/'>wxPython</a> GUI toolkit. Includes many tests of advanced features.<br>
-</li><li><a href='https://github.com/cztomczak/cefpython/blob/master/cefpython/cef3/windows/binaries_32bit/pywin32.py'>pywin32.py</a> - example of embeddig using the pywin32 extension.<br>
-</li><li><a href='https://github.com/cztomczak/cefpython/blob/master/cefpython/cef3/windows/binaries_32bit/pygtk_.py'>pygtk_.py</a> - example of embedding using the <a href='http://www.pygtk.org/'>PyGTK</a> GUI toolkit<br>
-</li><li><a href='https://github.com/cztomczak/cefpython/blob/master/cefpython/cef3/windows/binaries_32bit/pyqt.py'>pyqt.py</a> - example of embedding using the <a href='http://www.riverbankcomputing.co.uk/software/pyqt/intro'>PyQt</a> UI framework<br>
-</li><li><a href='https://github.com/cztomczak/cefpython/blob/master/cefpython/cef3/windows/binaries_32bit/pyside.py'>pyside.py</a> - example of embedding using the <a href='http://qt-project.org/wiki/PySide'>PySide</a> UI framework<br>
+<ul><li><a href='../blob/master/cefpython/cef3/windows/binaries_64bit/wxpython.py'>wxpython.py</a> - example of embedding using the <a href='http://www.wxpython.org/'>wxPython</a> GUI toolkit. Includes many tests of advanced features.<br>
+</li><li><a href='../blob/master/cefpython/cef3/windows/binaries_32bit/pywin32.py'>pywin32.py</a> - example of embeddig using the pywin32 extension.<br>
+</li><li><a href='../blob/master/cefpython/cef3/windows/binaries_32bit/pygtk_.py'>pygtk_.py</a> - example of embedding using the <a href='http://www.pygtk.org/'>PyGTK</a> GUI toolkit<br>
+</li><li><a href='../blob/master/cefpython/cef3/windows/binaries_32bit/pyqt.py'>pyqt.py</a> - example of embedding using the <a href='http://www.riverbankcomputing.co.uk/software/pyqt/intro'>PyQt</a> UI framework<br>
+</li><li><a href='../blob/master/cefpython/cef3/windows/binaries_32bit/pyside.py'>pyside.py</a> - example of embedding using the <a href='http://qt-project.org/wiki/PySide'>PySide</a> UI framework<br>
 </li><li>The Inno setup and Distutils distributions come with the cefpython3.wx module with more wxPython examples. See <a href='https://code.google.com/p/cefpython/source/browse/cefpython/cef3/wx-subpackage/examples/sample1.py'>sample1.py</a>, <a href='https://code.google.com/p/cefpython/source/browse/cefpython/cef3/wx-subpackage/examples/sample2.py'>sample2.py</a>, <a href='https://code.google.com/p/cefpython/source/browse/cefpython/cef3/wx-subpackage/examples/sample3.py'>sample3.py</a>.</li></ul>
 
 <h2>Notes</h2>

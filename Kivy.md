@@ -4,7 +4,7 @@ Example of embedding an off-screen rendered browser using the [Kivy](http://kivy
 
 ## Source ##
 
-[kivy_.py](https://github.com/cztomczak/cefpython/blob/master/cefpython/cef3/linux/binaries_64bit/kivy_.py)
+[kivy_.py](../blob/master/cefpython/cef3/linux/binaries_64bit/kivy_.py)
 
 ## Screenshot ##
 

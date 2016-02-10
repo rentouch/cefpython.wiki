@@ -78,7 +78,7 @@ bool <b>OnTitleChange</b>(<a href='Browser'>Browser</a> <code>browser</code>, st
 <blockquote>Return True to call these two functions automatically, otherwise return False.</blockquote>
 
 <blockquote>If you would like to implement it differently, have a look at the default implementation of SetTitle() & SetIcon() in WindowUtils:<br>
-<a href='https://github.com/cztomczak/cefpython/blob/master/cefpython/window_utils_win.pyx'>https://github.com/cztomczak/cefpython/blob/master/cefpython/window_utils_win.pyx</a></blockquote>
+<a href='../blob/master/cefpython/window_utils_win.pyx'>../blob/master/cefpython/window_utils_win.pyx</a></blockquote>
 
 bool <b>OnTooltip</b>(<a href='Browser'>Browser</a> <code>browser</code>, string <code>&amp;text[0]</code>)<br>
 <br>

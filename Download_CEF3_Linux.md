@@ -44,12 +44,12 @@ It is recommended to run the wxpython.py example which presents the most feature
 <pre><code>sudo apt-get install python-wxtools<br>
 </code></pre>
 
-<ul><li><a href='https://github.com/cztomczak/cefpython/blob/master/cefpython/cef3/linux/binaries_64bit/wxpython.py'>wxpython.py</a> - example of embedding using the <a href='http://www.wxpython.org/'>wxPython</a> GUI toolkit. Includes many tests of advanced features.<br>
-</li><li><a href='https://github.com/cztomczak/cefpython/blob/master/cefpython/cef3/linux/binaries_64bit/wxpython-response.py'>wxpython-response.py</a> - example of reading/modifying all resource requests<br>
-</li><li><a href='https://github.com/cztomczak/cefpython/blob/master/cefpython/cef3/linux/binaries_64bit/kivy_.py'>kivy_.py</a> - example of embedding an off-screen rendered browser using the <a href='http://kivy.org/'>Kivy</a> framework, see <a href='Kivy'>the screenshot</a>
-</li><li><a href='https://github.com/cztomczak/cefpython/blob/master/cefpython/cef3/linux/binaries_64bit/pygtk_.py'>pygtk_.py</a> - example of embedding using the <a href='http://www.pygtk.org/'>PyGTK</a> GUI toolkit<br>
-</li><li><a href='https://github.com/cztomczak/cefpython/blob/master/cefpython/cef3/linux/binaries_64bit/pyqt.py'>pyqt.py</a> - example of embedding using the <a href='http://www.riverbankcomputing.co.uk/software/pyqt/intro'>PyQt</a> UI framework<br>
-</li><li>The distutils setup distribution and the debian package come with the cefpython3.wx module with more wxPython examples. See <a href='https://github.com/cztomczak/cefpython/blob/master/cefpython/cef3/wx-subpackage/examples/sample1.py'>sample1.py</a>, <a href='https://github.com/cztomczak/cefpython/blob/master/cefpython/cef3/wx-subpackage/examples/sample2.py'>sample2.py</a>, <a href='https://github.com/cztomczak/cefpython/blob/master/cefpython/cef3/wx-subpackage/examples/sample3.py'>sample3.py</a>.<br>
+<ul><li><a href='../blob/master/cefpython/cef3/linux/binaries_64bit/wxpython.py'>wxpython.py</a> - example of embedding using the <a href='http://www.wxpython.org/'>wxPython</a> GUI toolkit. Includes many tests of advanced features.<br>
+</li><li><a href='../blob/master/cefpython/cef3/linux/binaries_64bit/wxpython-response.py'>wxpython-response.py</a> - example of reading/modifying all resource requests<br>
+</li><li><a href='../blob/master/cefpython/cef3/linux/binaries_64bit/kivy_.py'>kivy_.py</a> - example of embedding an off-screen rendered browser using the <a href='http://kivy.org/'>Kivy</a> framework, see <a href='Kivy'>the screenshot</a>
+</li><li><a href='../blob/master/cefpython/cef3/linux/binaries_64bit/pygtk_.py'>pygtk_.py</a> - example of embedding using the <a href='http://www.pygtk.org/'>PyGTK</a> GUI toolkit<br>
+</li><li><a href='../blob/master/cefpython/cef3/linux/binaries_64bit/pyqt.py'>pyqt.py</a> - example of embedding using the <a href='http://www.riverbankcomputing.co.uk/software/pyqt/intro'>PyQt</a> UI framework<br>
+</li><li>The distutils setup distribution and the debian package come with the cefpython3.wx module with more wxPython examples. See <a href='../blob/master/cefpython/cef3/wx-subpackage/examples/sample1.py'>sample1.py</a>, <a href='../blob/master/cefpython/cef3/wx-subpackage/examples/sample2.py'>sample2.py</a>, <a href='../blob/master/cefpython/cef3/wx-subpackage/examples/sample3.py'>sample3.py</a>.<br>
 </li><li><a href='https://gist.github.com/croxis/9789973'>basic.py</a> - example of off-screen rendering using the <a href='http://www.panda3d.org/'>Panda3D</a> game engine. See <a href='http://www.panda3d.org/forums/viewtopic.php?f=8&t=16861'>this topic</a> on Panda3D Forums for more details.</li></ul>
 
 <h2>Uninstall</h2>

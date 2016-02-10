@@ -8,7 +8,7 @@ You must keep a strong reference to the `ResourceHandler` object while resource 
 
 Make requests using [WebRequest](WebRequest) and [WebRequestClient](WebRequestClient).
 
-The `ResourceHandler` example can be found in the [wxpython-response.py](https://github.com/cztomczak/cefpython/blob/master/cefpython/cef3/linux/binaries_64bit/wxpython-response.py) script.
+The `ResourceHandler` example can be found in the [wxpython-response.py](../blob/master/cefpython/cef3/linux/binaries_64bit/wxpython-response.py) script.
 
 ## CEF 3 ##
 
